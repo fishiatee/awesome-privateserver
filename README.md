@@ -353,7 +353,6 @@ Different server implementations will be categorized by the games that they're u
 > Developed by miHoYo. Published by miHoYo in China and HoYoverse worldwide.
 
 * 🟥 [Yoshunko](https://git.xeondev.com/yoshunko/yoshunko) `Zig/AGPL-3.0`
-    * 🟥 [Remielle](https://github.com/thexeondev/remielle) `Zig/AGPL-3.0`
     * 🟩 [Zigie](https://git.xeondev.com/RiduTimes/zigie) `Zig/AGPL-3.0`
 
 ---
