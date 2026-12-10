@@ -39,6 +39,7 @@ Contributions are always appreciated, check the [Contributing](#contributing) se
     * [Punishing: Gray Raven (2019)](#punishing-gray-raven-2019)
     * [Ragnarok Online (2002)](#ragnarok-online-2002)
     * [Reverse: 1999 (2023)](#reverse-1999-2023)
+    * [Silver Palace (2026)](#silver-palace-2026)
     * [Snowbreak: Containment Zone (2023)](#snowbreak-containment-zone-2023)
     * [Stella Sora (2025)](#stella-sora-2025)
     * [Wuthering Waves (2024)](#wuthering-waves-2024)
@@ -70,16 +71,16 @@ Different server implementations will be categorized by the games that they're u
 ### ALLfiring (2026)
 
 > [!NOTE]
-> Developed and published by Genmugame.
+> [Official website](https://allfiring.genmugame.com/)
 
-* 🟩 [garcia](https://github.com/yoncodes/garcia) `Rust`
+* 🟥 [garcia](https://github.com/yoncodes/garcia) `Rust/ARR`
 
 ---
 
 ### Among Us (2018)
 
 > [!NOTE]
-> Developed and published by Innersloth.
+> [Official website](https://www.innersloth.com/games/among-us/)
 
 * 🟩 [Impostor](https://github.com/Impostor/Impostor) `C#/GPL-3.0`
 
@@ -88,17 +89,16 @@ Different server implementations will be categorized by the games that they're u
 ### Arcaea (2017)
 
 > [!NOTE]
-> Developed and published by Lowiro.
+> [Official website](https://arcaea.lowiro.com/)
 
 * 🟩 [Arcaea-server](https://github.com/Lost-MSth/Arcaea-server) `Python/MIT`
-    * 🟩 [Notable fork](https://github.com/Moli13337/Arcaea-6.15.0c)[^1] `Python/GPL-3.0`
 
 ---
 
 ### Arknights (2019)
 
 > [!NOTE]
-> Developed by Hypergryph. Published by Hypergryph in China, Gryphline in Taiwan, and Yostar worldwide.
+> [Official website](https://www.arknights.global/)
 
 * 🟥 [DoctoratePy](https://github.com/nonobject14514/DoctoratePy) `Python/ARR`
     * 🟩 [OpenDoctoratePy-EX](https://dc.jiellll1219.qzz.io/jiellll1219/OpenDoctoratePy-EX-Public/) `Python/GPL-3.0`
@@ -109,26 +109,26 @@ Different server implementations will be categorized by the games that they're u
 ### Arknights: Endfield (2026)
 
 > [!NOTE]
-> Developed by Hypergryph. Published by Hypergryph in China, Ariel in Taiwan, Hong Kong and Macau, and Gryphline worldwide.
+> [Official website](https://endfield.gryphline.com/)
 
-* 🟩 [perlica-rs](https://github.com/Yoshk4e/perlica-rs)[^2] `Rust/AGPL-3.0`
+* 🟩 [perlica-rs](https://github.com/Yoshk4e/perlica-rs) `Rust/AGPL-3.0`
 
 ---
 
 ### Azur Lane (2017)
 
 > [!NOTE]
-> Developed by Manjuu. Published by Bilibili in China, XD Global in Korea, PWB Play in Taiwan, Hong Kong and Macau, and Yostar worldwide.
+> [Official website](https://azurlane.yo-star.com/)
 
-* 🟥 [Belfast](https://github.com/ggmolly/belfast) `Go/GPL-3.0`
-* 🟩 [Azurlane-9.7.205](https://github.com/Moli13337/Azurlane-9.7.205)[^3] `Kotlin/ARR`
+* 🟩 [Belfast](https://github.com/ggmolly/belfast) `Go/GPL-3.0`
+* 🟥 [Azurlane-9.7.205](https://github.com/Moli13337/Azurlane-9.7.205)[^1] `Kotlin/ARR`
 
 ---
 
 ### Blue Archive (2021)
 
 > [!NOTE]
-> Developed by Nexon Games/MX Studio. Published by Yostar in China and Japan, and Nexon worldwide.
+> [Official website](https://bluearchive.nexon.com/home)
 
 * 🟥 [BaPs](https://github.com/gucooing/BaPs) `Go/ARR`
 
@@ -137,7 +137,7 @@ Different server implementations will be categorized by the games that they're u
 ### Command & Conquer: Red Alert (1996)
 
 > [!NOTE]
-> Developed and published by Westwood Studios (now Electronic Arts).
+> [Wikipedia page](https://en.wikipedia.org/wiki/Command_%26_Conquer:_Red_Alert)
 
 * 🟩 [OpenRA](https://github.com/OpenRA/OpenRA) `C#/GPL-3.0`
 
@@ -146,7 +146,7 @@ Different server implementations will be categorized by the games that they're u
 ### Dragalia Lost (2018)
 
 > [!NOTE]
-> Developed by Cygames. Published by Nintendo. This game had reached End of Service since November 2022.
+> [Official website](https://dragalialost.com)
 
 * 🟩 [Dawnshard](https://github.com/SapiensAnatis/Dawnshard) `C#/MIT`
 * 🟩 [Orchis](https://github.com/CerisWhite/Orchis) `JavaScript/Custom`
@@ -156,7 +156,7 @@ Different server implementations will be categorized by the games that they're u
 ### Escape from Tarkov (2025)
 
 > [!NOTE]
-> Developed and published by Battlestate Games.
+> [Official website](https://www.escapefromtarkov.com)
 
 * 🟥 [Single Player Tarkov](https://github.com/sp-tarkov/server) `TypeScript/NCSA`
     * 🟥 [C# Rewrite](https://github.com/sp-tarkov/server-csharp) `C#/CC-BY-NC-SA-4.0`
@@ -167,7 +167,7 @@ Different server implementations will be categorized by the games that they're u
 ### Goddess of Victory: Nikke (2022)
 
 > [!NOTE]
-> Developed by Shift Up. Published by Level Infinite.
+> [Official website](https://nikke-en.com)
 
 * 🟩 [EpinelPS](https://github.com/EpinelPS/EpinelPS) `C#/AGPL-3.0`
 
@@ -176,44 +176,49 @@ Different server implementations will be categorized by the games that they're u
 ### Genshin Impact (2020)
 
 > [!NOTE]
-> Developed by miHoYo. Published by miHoYo in China and HoYoverse worldwide.
+> [Official website](https://genshin.hoyoverse.com)
 
 * 🟥 [Grasscutter](https://github.com/Grasscutters/Grasscutter) `Java/AGPL-3.0`
     * 🟩 [AGS-GC](https://github.com/Anime-Game-Servers/AGS-GC)
-    * 🟩 [LunaGC](https://github.com/girluh/LunaGC)
-* 🟩 [KazusaGI_cb2](https://github.com/Hiro420/KazusaGI_cb2) `C#/MIT`
+    * 🟥 [LunaGC](https://github.com/girluh/LunaGC)
+        * 🟩 [LunaGC-Renewed](https://github.com/Oroborius/LunaGC-Renewed)
+        * 🟩 [AstaPS](https://github.com/MeChen618/AstaPS)
+            * 🟩 [AstaPS-Starforge](https://github.com/certKinkyBRAT/AstaPS-Starforge)
+            * 🟩 [DOTD-PS-Community-Edition](https://github.com/VesperTheGreat/DOTD-PS-Community-Edition)
+* 🟥 [KazusaGI_cb2](https://github.com/Hiro420/KazusaGI_cb2) `C#/MIT`
 * 🟥 [hk4e-go](https://github.com/Kei-Luna/hk4e-go) `Go/Apache-2.0`
+* 🟩 [Starlight](https://github.com/kitkat-multiverse/Starlight) `C#/AGPL-3.0`
 
 ---
 
 ### Girls' Frontline 2: Exilium (2023)
 
 > [!NOTE]
-> Developed by MICA Team. Published by Darkwinter in China, North America, Australasia and Ireland, HaoPlay in the European Union, United Kingdom, Japan, South Korea and Taiwan, and THS Game in Vietnam.
+> [Official website](https://gf2exilium.sunborngame.com)
 
-* 🟩 [NTRSimulator](https://github.com/raphaeIl/NTRSimulator) `C#/ARR`
+* 🟥 [NTRSimulator](https://github.com/raphaeIl/NTRSimulator) `C#/ARR`
 
 ---
 
 ### Honkai Impact 3rd (2016)
 
 > [!NOTE]
-> Developed by miHoYo. Published by miHoYo in China, Nijigen Games in Taiwan, Hong Kong and Macau, Funtap in Vietnam, and HoYoverse worldwide.
+> [Official website](https://honkaiimpact3.hoyoverse.com)
 
 * 🟥 [KianaBH3](https://github.com/MikuLeaks/KianaBH3) `C#/ARR`
-* 🟩 [PemukulPaku](https://git.ely.my.id/MoleMole/PemukulPaku) `C#/ARR`
+* 🟥 [PemukulPaku](https://git.ely.my.id/MoleMole/PemukulPaku) `C#/ARR`
 
 ---
 
 ### Honkai: Star Rail (2023)
 
 > [!NOTE]
-> Developed by miHoYo. Published by miHoYo in China, Nijigen Games in Taiwan, Hong Kong and Macau, 3T Online in Vietnam, and HoYoverse worldwide.
+> [Official website](https://hsr.hoyoverse.com)
 
-* 🟩 [DanhengServer](https://github.com/DB-Sky/DanhengServer-OpenSource) `C#/AGPL-3.0`
+* 🟥 [DanhengServer](https://github.com/DB-Sky/DanhengServer-OpenSource) `C#/AGPL-3.0`
     * 🟥 [HyacineDH-3.8](https://github.com/DBKAHHK/HyacineDH-3.8)
     * 🟥 [HyacineDH-Core](https://github.com/DBKAHHK/HyacineDH-Core)
-    * 🟥 [March7thHoney](https://github.com/Mar7thLover/March7thHoney-OpenSource)[^4]
+    * 🟩 [March7thHoney](https://github.com/Mar7thLover/March7thHoney)
 * 🟥 [KazusaHSR_0.56](https://github.com/Hiro420/KazusaHSR_0.56) `C#/AGPL-3.0`
 * 🟥 [LunarCore](https://github.com/Melledy/LunarCore) `Java/AGPL-3.0`
 
@@ -222,7 +227,7 @@ Different server implementations will be categorized by the games that they're u
 ### Limbus Company (2023)
 
 > [!NOTE]
-> Developed and published by Project Moon.
+> [Official website](https://limbuscompany.com)
 
 * 🟩 [OpenLethe](https://github.com/LEAGUE-OF-NINE/OpenLethe) `C#/ARR`
 
@@ -231,7 +236,7 @@ Different server implementations will be categorized by the games that they're u
 ### Love Live! School idol festival 2 MIRACLE LIVE! (2024)
 
 > [!NOTE]
-> Developed by GREE and published by Bushiroad. This game had reached End of Service since May 2024.
+> [Official website](https://lovelive-sif2.com)
 
 * 🟩 [ew](https://github.com/ethanaobrien/ew) `Rust/GPL-3.0`
 
@@ -240,7 +245,7 @@ Different server implementations will be categorized by the games that they're u
 ### Minecraft (2009)
 
 > [!NOTE]
-> Developed and published by Mojang Studios.
+> [Official website](https://minecraft.net)
 
 * 🟩 [Pumpkin](https://github.com/Pumpkin-MC/Pumpkin) `Rust/MIT`
 * 🟩 [SteelMC](https://github.com/Steel-Foundation/SteelMC) `Rust/AGPL-3.0`
@@ -249,10 +254,10 @@ Different server implementations will be categorized by the games that they're u
 
 ---
 
-### NieR Re[in]carnation (2021)
+### NieR Re\[in\]carnation (2021)
 
 > [!NOTE]
-> Developed by Applibot. Published by Square Enix. This game had reached End of Service since April 2024.
+> [Wikipedia page](https://en.wikipedia.org/wiki/Nier_Reincarnation)
 
 * 🟩 [Lunar Tear](https://github.com/Walter-Sparrow/lunar-tear) `Go/MIT`
 
@@ -261,7 +266,7 @@ Different server implementations will be categorized by the games that they're u
 ### osu! (2007)
 
 > [!NOTE]
-> Developed by ppy and the osu! development team.
+> [Official website](https://osu.ppy.sh)
 
 * 🟩 [Sunrise](https://github.com/SunriseCommunity/Sunrise) `C#/MIT`
 * 🟧 [bancho.py](https://github.com/osuAkatsuki/bancho.py) `Python/MIT`
@@ -274,7 +279,7 @@ Different server implementations will be categorized by the games that they're u
 ### OverField (2025)
 
 > [!NOTE]
-> Developed and published by INUTAN Limited.
+> [Steam page](https://store.steampowered.com/app/3879660/OverField)
 
 * 🟩 [LoLo](https://github.com/BanterSR/Lolo) `Go/Apache-2.0`
 * 🟩 [of-ps](https://github.com/byzp/of-ps) `Python/AGPL-3.0`
@@ -284,7 +289,7 @@ Different server implementations will be categorized by the games that they're u
 ### Punishing: Gray Raven (2019)
 
 > [!NOTE]
-> Developed and published by Kuro Games.
+> [Official website](https://pgr.kurogame.net)
 
 * 🟥 [AscNet](https://github.com/rafi1212122/AscNet) `C#/ARR`
     * 🟥 [Lucia](https://github.com/yoncodes/Lucia)
@@ -295,7 +300,7 @@ Different server implementations will be categorized by the games that they're u
 ### Ragnarok Online (2002)
 
 > [!NOTE]
-> Developed and published by Gravity.
+> [Official website](https://iro.ragnarokonline.com)
 
 * 🟩 [rAthena](https://github.com/rathena/rathena) `C/GPL-3.0`
 
@@ -304,17 +309,26 @@ Different server implementations will be categorized by the games that they're u
 ### Reverse: 1999 (2023)
 
 > [!NOTE]
-> Developed and published by Bluepoch.
+> [Official website](https://re1999.bluepoch.com)
 
 * 🟥 [sonetto-rs](https://github.com/Yoshk4e/sonetto-rs) `Rust/ARR`
 * 🟩 [enigma](https://github.com/yoncodes/enigma) `Rust/ARR`
 
 ---
 
+### Silver Palace (2026)
+
+> [!NOTE]
+> [Official website](https://silverpalace.elementagames.com)
+
+* 🟩 [Lunaria](https://github.com/Yoshk4e/Lunaria) `C#/AGPL-3.0`
+
+---
+
 ### Snowbreak: Containment Zone (2023)
 
 > [!NOTE]
-> Developed and published by Amazing Seasun Games.
+> [Official website](https://snowbreak.amazingseasun.com)
 
 * 🟩 [MikuSB](https://github.com/MikuLeaks/MikuSB) `C#/MIT`
 
@@ -323,7 +337,7 @@ Different server implementations will be categorized by the games that they're u
 ### Stella Sora (2025)
 
 > [!NOTE]
-> Developed and published by Yostar.
+> [Official website](https://stellasora.global)
 
 * 🟩 [Nebula](https://github.com/Melledy/Nebula) `Java/AGPL-3.0`
 
@@ -332,7 +346,7 @@ Different server implementations will be categorized by the games that they're u
 ### Wuthering Waves (2024)
 
 > [!NOTE]
-> Developed and published by Kuro Games.
+> [Official website](https://wutheringwaves.kurogames.com)
 
 * 🟥 [Wicked Waifus](https://git.xeondev.com/wickedwaifus/wicked-waifus-rs) `Rust/AGPL-3.0`
 * 🟩 [Zizzy](https://git.xeondev.com/WavyRooms/zizzy) `Zig/ARR`
@@ -340,8 +354,9 @@ Different server implementations will be categorized by the games that they're u
 ---
 
 ### Yu-Gi-Oh! Master Duel (2022)
+
 > [!NOTE]
-> Developed and published by Konami Digital Entertainment.
+> [Official website](https://www.konami.com/yugioh/masterduel)
 
 * 🟩 [YgoMaster](https://github.com/pixeltris/YgoMaster) `C#/MIT`
 
@@ -350,24 +365,21 @@ Different server implementations will be categorized by the games that they're u
 ### Zenless Zone Zero (2024)
 
 > [!NOTE]
-> Developed by miHoYo. Published by miHoYo in China and HoYoverse worldwide.
+> [Official website](https://zenless.hoyoverse.com)
 
 * 🟥 [Yoshunko](https://git.xeondev.com/yoshunko/yoshunko) `Zig/AGPL-3.0`
-    * 🟩 [Zigie](https://git.xeondev.com/RiduTimes/zigie) `Zig/AGPL-3.0`
+    * 🟩 [Zigie](https://git.xeondev.com/RiduTimes/zigie)
 
 ---
 
 ### World Flipper (2019)
-
-> [!NOTE]
-> Developed and published by Cygames. This game had reached End of Service since July 2024.
 
 * 🟥 [Starpoint](https://github.com/duosii/starpoint) `TypeScript/GPL-3.0`
 
 ### World of Warcraft (2004)
 
 > [!NOTE]
-> Developed and published by Blizzard Entertainment.
+> [Official website](https://worldofwarcraft.blizzard.com)
 
 * 🟩 [TrinityCore](https://github.com/TrinityCore/TrinityCore) `C++/GPL-2.0`
 * 🟩 [AzerothCore](https://github.com/azerothcore/azerothcore-wotlk) `C++/GPL-2.0`
@@ -391,20 +403,6 @@ All projects in the list must, at the very least, be distributed under a source-
 
 Projects licensed under [OSI-approved](https://opensource.org/licenses) licenses are and should be preferred where possible.
 
-### Cleanroom
-
-All projects in the list must be written using the [cleanroom approach](https://en.wikipedia.org/wiki/Clean-room_design).
-
-Essentially, with the exception of data files that the user is required to acquire by themselves, the server's logic must be entirely written from the ground up without relying on decompiled, leaked or otherwise proprietary code.
-
-#### AI generated code
-
-Usage of AI (or "agents") is controversial, but they can be useful especially when it comes to reverse engineering.
-
-Projects that use AI in any way will be reviewed on a case-by-case basis.
-
-Fully vibe-coded projects are likely to be rejected outright. Suppose they even work, their maintainer may not be able to maintain it themselves once access to AI is cut off. Exceptions can still be made depending on whether or not the maintainer really knows what they are doing.
-
 ### Functionality
 
 All projects should, at the very least, have some degree of functionality implemented (in other words, the player should be able to do more than say staring at the login screen or walking around.)
@@ -417,7 +415,4 @@ When adding new entries, please refer to how existing ones are written to ensure
 
 If you have any questions, feel free to [create an issue](https://github.com/fishiatee/awesome-privateserver/issues/new). And once you got something neat going on, [open a pull request](https://github.com/fishiatee/awesome-privateserver/compare)!
 
-[^1]: The fork was re-licensed to GPLv3. This is legally dubious.
-[^2]: For Technical Alpha client only.
-[^3]: The project is licensed under GPL-3.0 according to the README, however the LICENSE file is not present.
-[^4]: Source code is no longer available for future versions.
+[^1]: The project is licensed under GPL-3.0 according to the README, however the LICENSE file is not present.
