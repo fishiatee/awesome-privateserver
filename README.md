@@ -112,6 +112,7 @@ Different server implementations will be categorized by the games that they're u
 > [Official website](https://endfield.gryphline.com/)
 
 * 🟩 [perlica-rs](https://github.com/Yoshk4e/perlica-rs) `Rust/AGPL-3.0`
+* 🟩 [LR-S](https://git.xeondev.com/LR/S) `Zig/AGPL-3.0`
 
 ---
 
@@ -348,8 +349,7 @@ Different server implementations will be categorized by the games that they're u
 > [!NOTE]
 > [Official website](https://wutheringwaves.kurogames.com)
 
-* 🟥 [Wicked Waifus](https://git.xeondev.com/wickedwaifus/wicked-waifus-rs) `Rust/AGPL-3.0`
-* 🟩 [Zizzy](https://git.xeondev.com/WavyRooms/zizzy) `Zig/ARR`
+* 🟩 [Zizzy](https://git.xeondev.com/CoLynch/zizzy) `Zig/AGPL-3.0`
 
 ---
 
@@ -367,8 +367,7 @@ Different server implementations will be categorized by the games that they're u
 > [!NOTE]
 > [Official website](https://zenless.hoyoverse.com)
 
-* 🟥 [Yoshunko](https://git.xeondev.com/yoshunko/yoshunko) `Zig/AGPL-3.0`
-    * 🟩 [Zigie](https://git.xeondev.com/RiduTimes/zigie)
+* 🟩 [Zinni](https://git.xeondev.com/CovenantOfDayat/zinni) `Zig/AGPL-3.0`
 
 ---
 
