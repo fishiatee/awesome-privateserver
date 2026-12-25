@@ -198,6 +198,7 @@ Different server implementations will be categorized by the games that they're u
 > [Official website](https://gf2exilium.sunborngame.com)
 
 * 🟥 [NTRSimulator](https://github.com/raphaeIl/NTRSimulator) `C#/ARR`
+* 🟩 [ElmoSimulator](https://github.com/kianhadian34/gfl2-private-server) `C#/ARR`
 
 ---
 
